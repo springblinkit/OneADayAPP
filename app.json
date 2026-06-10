@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "One A Day",
+    "slug": "one-a-day",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "oneaday",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.outspring.oneaday"
+    },
+    "android": {
+      "package": "com.outspring.oneaday",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
